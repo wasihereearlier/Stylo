@@ -1,0 +1,11 @@
+# APKs are published as GitHub Release assets, never committed to the repository.
+*.apk
+*.aab
+# Signing keys and secrets must never be here.
+*.jks
+*.keystore
+*.properties
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
